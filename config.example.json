@@ -1,0 +1,71 @@
+{
+    "// chat_tempmail": "ChatTempMail 临时邮箱 — 接收 OpenAI 验证码邮件",
+    "chat_tempmail": {
+        "base_url": "https://chat-tempmail.com",
+        "api_key": "your_chat_tempmail_api_key",
+        "domain": "xhslink.me",
+        "expiry_time": 86400000,
+        "auto_delete_email": false,
+        "auto_delete_messages": false
+    },
+
+    "// cli_proxy_api": "CLIProxyAPI 管理端 — 自动上传 Codex 认证文件",
+    "cli_proxy_api": {
+        "base_url": "YOUR_CLI_PROXY_API_BASE_URL",
+        "management_key": "",
+        "upload_auth_file": false,
+        "dry_run": true,
+        "timeout": 20,
+        "filename_template": "codex-{email}.json",
+        "fail_on_upload_error": false
+    },
+
+    "// chatgpt": "OpenAI / ChatGPT 端点（通常无需修改）",
+    "chatgpt": {
+        "auth_base_url": "https://auth.openai.com",
+        "chat_base_url": "https://chatgpt.com",
+        "mail_domain": "xhslink.me",
+        "email_username_length": 10,
+        "chat_web_client_id": "app_X8zY6vW2pQ9tR3dE7nK1jL5gH",
+        "codex_client_id": "app_EMoamEEZ73f0CkXaXp7hrann"
+    },
+
+    "// registration": "注册参数",
+    "registration": {
+        "password_random_length": 12,
+        "password_suffix": "!A1",
+        "password_charset": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789",
+        "max_captcha_attempts": 5
+    },
+
+    "// phone_sms": "HeroSMS 接码平台",
+    "phone_sms": {
+        "herosms_api_key": "your_herosms_api_key",
+        "service": "dr",
+        "country": "",
+        "max_price": 1,
+        "min_price": 0.02,
+        "blocked_countries": [],
+        "webhook_port": 0
+    },
+
+    "// timeouts": "超时时间（秒）",
+    "timeouts": {
+        "request": 20,
+        "email_poll": 120,
+        "poll_interval": 3,
+        "token_cache_ttl": 300
+    },
+
+    "// output": "输出路径",
+    "output": {
+        "directory": ".",
+        "filename_pattern": "chatgpt_{email}_{timestamp}.json"
+    },
+
+    "// http": "HTTP 默认头",
+    "http": {
+        "user_agent_chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/148.0.0.0 Safari/537.36",
+        "accept_language": "en-US,en;q=0.9"
+    }
+}
